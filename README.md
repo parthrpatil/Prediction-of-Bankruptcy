@@ -1,0 +1,1 @@
+This project predicts startup bankruptcy using machine learning on real financial data. By analyzing profitability, debt ratios, and return on assets, it identifies key risk indicators. Models like Logistic Regression, Random Forest, and ANN evaluate accuracy while offering insights into financial stability
